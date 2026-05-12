@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pysnmp
+groq
+python-dotenv
+pydantic
